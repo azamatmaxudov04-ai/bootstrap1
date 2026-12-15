@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Movies catalog</title>
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    
+    .card-img-top { height: 240px; object-fit: cover; }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1 class="text-center my-3">Movies catalog</h1>
+
+  <div class="row">
+
+    
+    <div class="col-12 col-md-4">
+
+      <input type="text" class="form-control mb-3" placeholder="Movie name">
+      <input type="text" class="form-control mb-3" placeholder="Movie series">
+
+      <select class="form-select mb-3">
+        <option>All</option>
+        <option>Movie</option>
+        <option>Series</option>
+      </select>
+
+      <select class="form-select mb-3">
+        <option>All</option>
+        <option>2018</option>
+        <option>2012</option>
+      </select>
+
+      <button class="btn btn-primary w-100 mb-4">Search</button>
+
+      <h3 class="mb-3">Bookmarked movies</h3>
+      <ul class="list-group mb-4">
+        <li class="list-group-item">
+          <h5>Avengers: Infinity war</h5>
+          <button class="btn btn-danger">Remove</button>
+        </li>
+        <li class="list-group-item">
+          <h5>The avengrs</h5>
+          <button class="btn btn-danger">Remove</button>
+        </li>
+        <li class="list-group-item">
+          <h5>12 years a slave</h5>
+          <button class="btn btn-danger">Remove</button>
+        </li>
+      </ul>
+    </div>
+
+    
+    <div class="col-12 col-md-8">
+
+      <h2>Search results: 39</h2>
+      <div class="alert alert-success">Use form on the left to search for a movie</div>
+
+      <div class="row row-cols-1 row-cols-md-2 g-5">
+
+       
+        <div class="col">
+          <div class="card">
+            
+            <img src="/avangers.jpg" class="card-img-top" alt="Avengers: Infinity war">
+            <div class="card-body">
+              <h5 class="card-title">Avengers: Infinity war</h5>
+              <p class="mb-2"><i class="bi bi-calendar3"></i> 2018</p>
+              <p><i class="bi bi-star-fill text-warning"></i> 8.7</p>
+              <div class="d-flex justify-content-center gap-3">
+                <button class="btn btn-outline-primary btn-sm">Primary</button>
+                <button class="btn btn-outline-secondary btn-sm">Secondary</button>
+                <button class="btn btn-outline-success btn-sm">Success</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      
+        <div class="col">
+          <div class="card">
+            
+            <img src="/ironman.jpg" class="card-img-top" alt="The Avengeres">
+            <div class="card-body">
+              <h5 class="card-title">The Avengeres</h5>
+              <p class="mb-2"><i class="bi bi-calendar3"></i> 2012</p>
+              <p><i class="bi bi-star-fill text-warning"></i> 8.1</p>
+              <div class="d-flex justify-content-center gap-3">
+                <button class="btn btn-outline-primary btn-sm">Primary</button>
+                <button class="btn btn-outline-secondary btn-sm">Secondary</button>
+                <button class="btn btn-outline-success btn-sm">Success</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    
+       <nav class="mt-5 mb-4">
+        <ul class="pagination justify-content-center">
+          <li class="page-item active"><a class="page-link" href="#">1</a></li>
+          <li class="page-item"><a class="page-link" href="#">2</a></li>
+          <li class="page-item"><a class="page-link" href="#">3</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
